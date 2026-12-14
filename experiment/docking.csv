@@ -1,0 +1,22 @@
+﻿stage,chembl_id,predicted_pIC50,affinity_kcal_mol,cnn_pose_score,redock_rmsd_A,status,failure_reason
+redocking_control,3ERT_OHT,,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL3527600,7.048023,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL206500,6.482291,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL3329500,6.472213,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL1572100,6.470848,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL3440800,6.454114,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL3715000,6.444676,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL299400,6.443283,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL3305700,6.435034,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL389200,6.423997,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL4648200,6.422962,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL1836300,6.421587,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL3359200,6.405549,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL336800,6.4005,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL5483700,6.361336,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL326500,6.330913,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL595200,6.327314,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL222700,6.316068,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL3463200,6.314891,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL5913800,6.277534,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).
+candidate,CHEMBL2370800,6.266233,,,,not_run,not_run: gnina/gnina image is not present locally and docker pull failed because Docker Desktop could not resolve registry/cloudfront hosts (no HTTPS proxy).

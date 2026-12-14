@@ -1,0 +1,15 @@
+﻿stage,count,rule
+input_total,2897819.0,All rows in the ZIP member
+sampled_by_id_rule,28898.0,"Fixed ID rule: numeric CHEMBL ID divisible by 100 (about 1%); deterministic convenience sample, not a random sample"
+valid_smiles,28898.0,Sample rows successfully parsed by RDKit
+ro5_pass_le_1_violation,24891.0,"At most one violation among MW<=500, LogP<=5, HBD<=5, HBA<=10"
+representatives,22693.0,"Up to 3 per Bemis-Murcko scaffold; ranked by violation count ascending, then CHEMBL ID ascending; fewer retained when fewer eligible candidates exist"
+esol_training_rows,1128.0,Valid RDKit structures with measured ESOL logS; measured target column used
+scaffold_split_train_rows,1009.0,"GroupShuffleSplit; 80/20 target, random_state=42"
+scaffold_split_test_rows,119.0,54 Bemis-Murcko scaffold groups; no overlap with train
+scaffold_test_MAE_logS,0.747649,MAE on held-out scaffold groups; logS units
+candidate_predictions,28898.0,All rows from experiment/audit.csv
+outside_ESOL_feature_range,1598.0,At least one input descriptor outside the training-set min/max; predictions are extrapolations
+logS_ge_-4_retained,8020.0,Predicted logS >= -4.0
+logS_lt_-4_excluded,20878.0,Predicted logS < -4.0
+Representative rows in audit.csv,22693,Actual rows in experiment/audit.csv where status == representative; terminal audit count for screening-report consistency gate
